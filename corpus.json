@@ -1,0 +1,11 @@
+{
+  "path": "ecuador/national/caselaw",
+  "name": "Ecuador: case law",
+  "language": "es",
+  "kind": "judgments",
+  "history": "in-force",
+  "in_force_trailer": "In-force",
+  "corpus": "ec/national/caselaw",
+  "coverage": "648 decisions (sentencias) of the Corte Constitucional del Ecuador, one file and one commit each, dated the day decided",
+  "record_note": "Court decisions, not laws. Published by Lexifina for free, non-commercial public access, with the source named. The terms the decisions are reused under are in LICENSE. Cases about children, family matters, or sexual or gender violence are left out."
+}
